@@ -4,7 +4,7 @@
 > **Organization:** Advance Soft Logics  
 > **Track:** Mobile App Development Track  
 > **Week:** 3 of 6 — Backend-as-a-Service Integration (Supabase)  
-> **Repository:** `asl-internship-mobile-week3-<yourname>`
+> **Repository:** `asl-internship-mobile-week3-Musa Kaleem
 
 ---
 
